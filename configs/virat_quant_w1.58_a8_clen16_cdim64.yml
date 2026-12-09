@@ -1,0 +1,35 @@
+seed: 42
+dataset: VIRAT
+
+clip_len: 16
+frame_stride: 1
+clip_step: null
+batch_size: 32
+num_workers: 8
+epochs: 50
+
+lr: 0.0004
+weight_decay: 0.01
+loss: l1
+
+snr_mode: random
+snr_train: 10
+snr_range: [0, 25]
+snr_eval: [0, 5, 10, 15, 20, 25]
+channel: awgn
+
+use_keyframes: false
+num_keyframes: 4
+channel_dim: 64
+
+use_quant: true
+a_mode: int8
+w_mode: b1.58
+train_stage: joint
+
+exp_dir: null
+device_ids: null
+
+use_wandb: false
+wandb_prj: Semantic-ViT-Keyframe
+wandb_run: null
